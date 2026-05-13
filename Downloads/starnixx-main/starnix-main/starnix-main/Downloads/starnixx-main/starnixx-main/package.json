@@ -1,0 +1,11 @@
+{
+  "name": "minecraft-bot",
+  "version": "1.0.0",
+  "main": "fah.js",
+  "scripts": {
+    "start": "node fah.js"
+  },
+  "dependencies": {
+    "mineflayer": "^4.14.0"
+  }
+}
